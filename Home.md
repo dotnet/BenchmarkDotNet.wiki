@@ -16,6 +16,7 @@ Please, use the `develop` branch for developing. The `master` branch should corr
   * # of GC Collections (Gen 0, 1 & 2)
   * Memory Allocations (bytes/line)
   * CPU Sampling Profiler
+  * Performance Counters
 * Graphing results
 * Multithreading support
 * LinqPad support: [#66](https://github.com/PerfDotNet/BenchmarkDotNet/issues/66)
