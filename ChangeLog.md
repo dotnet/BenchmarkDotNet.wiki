@@ -1,4 +1,3 @@
-# ChangeLog
 ## 0.8.2
 * Changes in the Summary table
   * Summary table now supports ResultExtenders that can add new column to the table
