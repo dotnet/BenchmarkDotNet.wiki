@@ -16,4 +16,5 @@ ConfidenceInterval = [116.0086 us; 121.0510 us] (CI 95%)
 * Updated environment info
   * Added Stopwatch `Frequency` and `Resolution`
   * Split common benchmark properties (like `Mode`, `Platform`, `Runtime`) in several lines (3 properties per line)
+* Log improvements: add total time, statistics, list of exported files
 * Bug fixes
