@@ -1,3 +1,7 @@
+## 0.9.0
+* New API
+* Autodetermination of amount iteration for warmup/target idle/main iterations, duration of iteration, amount of CLR launches.
+
 ## 0.8.2
 * Changes in the Summary table
   * Summary table now supports ResultExtenders that can add new column to the table
