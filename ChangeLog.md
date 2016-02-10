@@ -13,7 +13,7 @@
 * Statistic improvements, now you have detailed statistic in the console log like follows:
 ```
 Mean = 118.5298 us, StdError = 1.2863 us (N = 30, StdDev = 7.0454 us)
-Min = 109.1602 us, Q1 = 113.2700 us, Median = 117.1794 us, Q3 = 123.3944 us, Max = 132.5764 us
+Min = 109.1602 us, Median = 117.1794 us, Max = 132.5764 us
 IQR = 10.1244 us, LowerFence = 98.0834 us, UpperFence = 138.5810 us
 ConfidenceInterval = [116.0086 us; 121.0510 us] (CI 95%)
 ```
