@@ -1,3 +1,6 @@
+## 0.9.1
+* Fixed: [#70](https://github.com/PerfDotNet/BenchmarkDotNet/issues/70), [#90](https://github.com/PerfDotNet/BenchmarkDotNet/issues/90)
+
 ## 0.9.0
 * New API
 * Autodetermination of amount iteration for warmup/target idle/main iterations, duration of iteration, amount of CLR launches.
