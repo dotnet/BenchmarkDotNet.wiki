@@ -1,11 +1,16 @@
 TODO - complete this list!
 
-* https://github.com/benaadams?tab=activity
-* http://www.mapperator.net/Benchmark
+## Projects
+* [Mapperator](http://www.mapperator.net/Benchmark)
 * [NBench (internally)](https://github.com/petabridge/NBench/blob/dev/benchmarks/NBench.Microbenchmarks/Program.cs)
 * [Roaring Bitmaps in .NET](https://github.com/Tornhoof/RoaringBitmap/blob/master/RoaringBitmap.Benchmark/MicroBenchmarks/MicroBenchmark.cs)
+* [DryIoc](https://bitbucket.org/dadhi/dryioc/issues/187/adapt-benchmarkdotnet-for-micro)
+
+## Blog Posts
+* [http://dikoding.cloudapp.net/chat/benchmarkdotnet](http://dikoding.cloudapp.net/chat/benchmarkdotnet)
 * [Ayende/RavenDB](https://ayende.com/blog/172579/code-review-challenge-the-concurrent-dictionary-refactoring-answer)(see comments)
 * [.NET Exceptions performance](https://gregit.wordpress.com/2015/10/04/net-exceptions-performance/)
 
-## Posts
-* [http://dikoding.cloudapp.net/chat/benchmarkdotnet](http://dikoding.cloudapp.net/chat/benchmarkdotnet)
+## Other
+* [CoreCLR Issues](https://github.com/dotnet/coreclr/issues?utf8=%E2%9C%93&q=is%3Aissue+BenchmarkDotNet+)
+* [CoreFX Issues](https://github.com/dotnet/corefx/issues?utf8=%E2%9C%93&q=is%3Aissue+BenchmarkDotNet+)
