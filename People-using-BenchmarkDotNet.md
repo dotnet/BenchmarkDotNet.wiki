@@ -11,6 +11,7 @@ TODO - complete this list!
 * [http://dikoding.cloudapp.net/chat/benchmarkdotnet](http://dikoding.cloudapp.net/chat/benchmarkdotnet)
 * [Ayende/RavenDB](https://ayende.com/blog/172579/code-review-challenge-the-concurrent-dictionary-refactoring-answer)(see comments)
 * [.NET Exceptions performance](https://gregit.wordpress.com/2015/10/04/net-exceptions-performance/)
+* [Benchmarking .NET code](http://www.hanselman.com/blog/BenchmarkingNETCode.aspx)
 
 ## Other
 * [CoreCLR Issues](https://github.com/dotnet/coreclr/issues?utf8=%E2%9C%93&q=is%3Aissue+BenchmarkDotNet+)
