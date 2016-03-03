@@ -1,5 +1,3 @@
-TODO - complete this list!
-
 ## Projects
 * [Mapperator](http://www.mapperator.net/Benchmark)
 * [NBench (internally)](https://github.com/petabridge/NBench/blob/dev/benchmarks/NBench.Microbenchmarks/Program.cs)
