@@ -8,12 +8,14 @@ TODO - complete this list!
 * [Noda Time](https://github.com/nodatime/nodatime/tree/master/src/NodaTime.Benchmarks/NodaTimeTests)
 * [Codealike](https://codealike.com)
 * [RavenDB](http://ravendb.net/)
+* [CacheManager](http://cachemanager.net/Documentation/Index/cachemanager_readme)
 
 ## Blog Posts
 * [http://dikoding.cloudapp.net/chat/benchmarkdotnet](http://dikoding.cloudapp.net/chat/benchmarkdotnet)
 * [Ayende/RavenDB](https://ayende.com/blog/172579/code-review-challenge-the-concurrent-dictionary-refactoring-answer)(see comments)
 * [.NET Exceptions performance](https://gregit.wordpress.com/2015/10/04/net-exceptions-performance/)
 * [Benchmarking .NET code](http://www.hanselman.com/blog/BenchmarkingNETCode.aspx)
+* [Benchmark - the correct tool](http://blogashwani.blogspot.co.il/2016/02/benchmark-correct-tool.html)
 
 ## Companies
 * [Corvalius](http://corvalius.com)
