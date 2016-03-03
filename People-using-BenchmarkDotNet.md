@@ -12,7 +12,7 @@ TODO - complete this list!
 
 ## Blog Posts
 * [http://dikoding.cloudapp.net/chat/benchmarkdotnet](http://dikoding.cloudapp.net/chat/benchmarkdotnet)
-* [Ayende/RavenDB](https://ayende.com/blog/172579/code-review-challenge-the-concurrent-dictionary-refactoring-answer)(see comments)
+* [Ayende/RavenDB](https://ayende.com/blog/172579/code-review-challenge-the-concurrent-dictionary-refactoring-answer) (see  the comments)
 * [.NET Exceptions performance](https://gregit.wordpress.com/2015/10/04/net-exceptions-performance/)
 * [Benchmarking .NET code](http://www.hanselman.com/blog/BenchmarkingNETCode.aspx)
 * [Benchmark - the correct tool](http://blogashwani.blogspot.co.il/2016/02/benchmark-correct-tool.html)
