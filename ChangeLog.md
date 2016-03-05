@@ -1,3 +1,8 @@
+## 0.9.2
+* DNX support (Closed [#51](https://github.com/PerfDotNet/BenchmarkDotNet/issues/51), Merged [#87](https://github.com/PerfDotNet/BenchmarkDotNet/issues/87))
+
+Milestone: [v0.9.2](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.2)
+
 ## 0.9.1
 * Fixed: [#70](https://github.com/PerfDotNet/BenchmarkDotNet/issues/70), [#90](https://github.com/PerfDotNet/BenchmarkDotNet/issues/90)
 
