@@ -7,6 +7,7 @@
 * [Codealike](https://codealike.com)
 * [RavenDB](http://ravendb.net/)
 * [CacheManager](http://cachemanager.net/Documentation/Index/cachemanager_readme)
+* [C# Object 2 Object Mapping Benchmarks](https://github.com/lusocoding/dotnet-objmap-benchmark)
 
 ## Blog Posts
 * [http://dikoding.cloudapp.net/chat/benchmarkdotnet](http://dikoding.cloudapp.net/chat/benchmarkdotnet)
