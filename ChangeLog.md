@@ -1,4 +1,4 @@
-## 0.9.3 *(soon)*
+## 0.9.3
 
 * CoreCLR support (Closed [#52](https://github.com/PerfDotNet/BenchmarkDotNet/issues/52), Merged [#113](https://github.com/PerfDotNet/BenchmarkDotNet/issues/113))
 
