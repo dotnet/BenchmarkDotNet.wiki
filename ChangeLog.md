@@ -6,6 +6,7 @@
 * Now environment info includes information about `HardwareTimerKind` and `JitModules`
 * Added `DryConfig`
 * Improved export performance, closed [#119](https://github.com/PerfDotNet/BenchmarkDotNet/issues/119), merged [#124](https://github.com/PerfDotNet/BenchmarkDotNet/pull/124)
+* Better cmd-line discoverability (see #78), e.g. run `Benchmark.exe --help` and some useful information will be printed
 
 Milestone: [v0.9.4](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.4)
 
