@@ -1,10 +1,13 @@
 ## _0.9.5 (soon)_
 
-* Bug fixes
-* Add validators
-* Add strong naming
-* Add `IOrderProvider`
-* Misc minor chanes
+* Added validators, JitOptimizationsValidator detects all non-optimzied dlls that were referenced [#134](https://github.com/PerfDotNet/BenchmarkDotNet/issues/134)
+* **Strong naming** [#101](https://github.com/PerfDotNet/BenchmarkDotNet/issues/101)
+* Add `IOrderProvider` [#107](https://github.com/PerfDotNet/BenchmarkDotNet/issues/107)
+* **Putting all the generated artifacts in a separate folder: ./BenchmarkDotNet.Artifacts/results** and ./BenchmarkDotNet.Artifacts/bin [#94](https://github.com/PerfDotNet/BenchmarkDotNet/issues/94)
+* Printing dotnet cli version for .NET Core and Dnx451, informing user when not installed. Closed [#128](https://github.com/PerfDotNet/BenchmarkDotNet/issues/128)
+* Supporting assembly redirects [#67](https://github.com/PerfDotNet/BenchmarkDotNet/issues/67)
+* Changed used msbuild version: 12 for .NET 4.5 (VS 2013), 14 for .NET 4.6 (VS 2015). Closed [#132](https://github.com/PerfDotNet/BenchmarkDotNet/issues/132) and [#137](https://github.com/PerfDotNet/BenchmarkDotNet/issues/137)
+* Misc minor changes
 
 Milestone: [v0.9.5](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.5)
 
