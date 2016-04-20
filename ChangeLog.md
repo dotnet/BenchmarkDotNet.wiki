@@ -1,3 +1,13 @@
+## 0.9.5
+
+* Bug fixes
+* Add validators
+* Add strong naming
+* Add `IOrderProvider`
+* Misc minor chanes
+
+Milestone: [v0.9.5](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.5)
+
 ## 0.9.4
 
 * Improved messages about error in benchmarks, see [#104](https://github.com/PerfDotNet/BenchmarkDotNet/issues/104)
