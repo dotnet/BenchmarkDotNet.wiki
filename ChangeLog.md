@@ -7,6 +7,9 @@
 * Printing dotnet cli version for .NET Core and Dnx451, informing user when not installed. Closed [#128](https://github.com/PerfDotNet/BenchmarkDotNet/issues/128)
 * Supporting assembly redirects [#67](https://github.com/PerfDotNet/BenchmarkDotNet/issues/67)
 * Changed used msbuild version: 12 for .NET 4.5 (VS 2013), 14 for .NET 4.6 (VS 2015). Closed [#132](https://github.com/PerfDotNet/BenchmarkDotNet/issues/132) and [#137](https://github.com/PerfDotNet/BenchmarkDotNet/issues/137)
+* Switched to new ‘dotnet’ target framework monikers (dotnet5.4 instead of dnxcore50), [why](https://github.com/aspnet/Announcements/issues/98)
+* dnx452, dnx46, net462 support added
+* [Executing single Benchmark for multiple Runtimes also with Diagnoser attached](https://github.com/PerfDotNet/BenchmarkDotNet/pull/117)
 * Misc minor changes
 
 Milestone: [v0.9.5](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.5)
