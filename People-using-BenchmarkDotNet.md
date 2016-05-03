@@ -17,6 +17,7 @@
 * [.NET Exceptions performance](https://gregit.wordpress.com/2015/10/04/net-exceptions-performance/)
 * [Benchmarking .NET code](http://www.hanselman.com/blog/BenchmarkingNETCode.aspx)
 * [Benchmark - the correct tool](http://blogashwani.blogspot.co.il/2016/02/benchmark-correct-tool.html)
+* [An Optimization Exercise](https://kevinmontrose.com/2016/04/26/an-optimization-exercise/)
 
 ## Companies
 * [Corvalius](http://corvalius.com)
