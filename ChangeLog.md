@@ -1,4 +1,17 @@
-## _0.9.5 (soon)_
+## 0.9.6
+
+_Milestone: [v0.9.6](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.6)_
+
+_Date: May 11, 2016_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.6
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.6-beta
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.9.6
+
+***
+
+## 0.9.5
 
 * Added validators, JitOptimizationsValidator detects all non-optimzied dlls that were referenced [#134](https://github.com/PerfDotNet/BenchmarkDotNet/issues/134)
 * **Strong naming** [#101](https://github.com/PerfDotNet/BenchmarkDotNet/issues/101)
@@ -12,7 +25,15 @@
 * [Executing single Benchmark for multiple Runtimes also with Diagnoser attached](https://github.com/PerfDotNet/BenchmarkDotNet/pull/117)
 * Misc minor changes
 
-Milestone: [v0.9.5](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.5)
+_Milestone: [v0.9.5](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.5)_
+
+_Date: May 02, 2016_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.5
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.5-beta
+
+***
 
 ## 0.9.4
 
@@ -26,25 +47,62 @@ Milestone: [v0.9.5](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=miles
 * Supporting all kinds of references for generated project (exact version, custom paths, GAC, sub-folders, dependent assemblies not copied), closed [#41](https://github.com/PerfDotNet/BenchmarkDotNet/issues/41), [#49](https://github.com/PerfDotNet/BenchmarkDotNet/issues/49), [#72](https://github.com/PerfDotNet/BenchmarkDotNet/issues/72), [#123](https://github.com/PerfDotNet/BenchmarkDotNet/issues/123), merged [#125](https://github.com/PerfDotNet/BenchmarkDotNet/pull/125)
 * Friendliness to LinqPad restored, closed [#66](https://github.com/PerfDotNet/BenchmarkDotNet/issues/66), merged [#125](https://github.com/PerfDotNet/BenchmarkDotNet/pull/125)
 
-Milestone: [v0.9.4](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.4)
+_Milestone: [v0.9.4](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.4)_
+
+_Date: March 24, 2016_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.4
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.4-beta
+
+***
 
 ## 0.9.3
 
 * CoreCLR support (Closed [#52](https://github.com/PerfDotNet/BenchmarkDotNet/issues/52), Merged [#113](https://github.com/PerfDotNet/BenchmarkDotNet/issues/113))
 
-Milestone: [v0.9.3](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.3)
+_Milestone: [v0.9.3](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.3)_
+
+_Date: March 13, 2016_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.3
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.3-beta
+
+***
 
 ## 0.9.2
 * Dnx451 support (Closed [#51](https://github.com/PerfDotNet/BenchmarkDotNet/issues/51), Merged [#87](https://github.com/PerfDotNet/BenchmarkDotNet/issues/87))
 
-Milestone: [v0.9.2](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.2)
+_Milestone: [v0.9.2](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.2)_
+
+_Date: March 5, 2016_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.2
+
+***
 
 ## 0.9.1
 * Fixed: [#70](https://github.com/PerfDotNet/BenchmarkDotNet/issues/70), [#90](https://github.com/PerfDotNet/BenchmarkDotNet/issues/90)
 
+_Date: February 10, 2016_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.1
+
+***
+
 ## 0.9.0
 * New API
 * Autodetermination of amount iteration for warmup/target idle/main iterations, duration of iteration, amount of CLR launches.
+
+_Date: February 9, 2016_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.0
+
+***
 
 ## 0.8.2
 * Changes in the Summary table
@@ -66,3 +124,8 @@ ConfidenceInterval = [116.0086 us; 121.0510 us] (CI 95%)
   * Split common benchmark properties (like `Mode`, `Platform`, `Runtime`) in several lines (3 properties per line)
 * Log improvements: add total time, statistics, list of exported files
 * Bug fixes
+
+_Date: January 19, 2016_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.8.2
