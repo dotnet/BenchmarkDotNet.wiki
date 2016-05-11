@@ -1,6 +1,7 @@
 ## 0.9.6
 
 * Added Percentiles (see [#164](https://github.com/PerfDotNet/BenchmarkDotNet/pull/164))
+* Added support for Json export (see [#84](https://github.com/PerfDotNet/BenchmarkDotNet/issues/84))
 
 _Milestone: [v0.9.6](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.6)_
 
