@@ -12,6 +12,7 @@
 * [RampUp - .NET library providing performant low-alloc algorithms and structures](https://github.com/Scooletz/RampUp)
 * [Age of Ascent](http://ageofascent.com/)
 * [infiniforms.io](infiniforms.io)
+* [ImageProcessor](https://github.com/JimBobSquarePants/ImageProcessor)
 
 ## Blog Posts
 * [http://dikoding.cloudapp.net/chat/benchmarkdotnet](http://dikoding.cloudapp.net/chat/benchmarkdotnet)
