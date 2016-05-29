@@ -1,7 +1,22 @@
+## 0.9.7
+
+* .NET Core RC2 support (see [#187](https://github.com/PerfDotNet/BenchmarkDotNet/pull/187))
+* Bugfixes
+
+_Milestone: [v0.9.7](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.7)_
+
+_Date: May 29, 2016_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.7
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.7-beta
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.9.7
+
 ## 0.9.6
 
 * Added Percentiles (see [#164](https://github.com/PerfDotNet/BenchmarkDotNet/pull/164))
 * Added support for Json export (see [#84](https://github.com/PerfDotNet/BenchmarkDotNet/issues/84))
+* Bugfixes
 
 _Milestone: [v0.9.6](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.6)_
 
