@@ -13,6 +13,7 @@
 * [Age of Ascent](http://ageofascent.com/)
 * [infiniforms.io](infiniforms.io)
 * [ImageProcessor](https://github.com/JimBobSquarePants/ImageProcessor)
+* [Accord.NET Framework](http://accord-framework.net/) ([benchmarks](https://github.com/accord-net/framework/blob/development/Tools/Performance/Comparer/CurrentVersion/KernelSupportVectorMachineTest.cs))
 
 ## Blog Posts
 * [http://dikoding.cloudapp.net/chat/benchmarkdotnet](http://dikoding.cloudapp.net/chat/benchmarkdotnet)
