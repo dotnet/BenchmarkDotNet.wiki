@@ -1,4 +1,4 @@
-## _0.9.8 (soon)_
+## 0.9.8
 
 * CoreCLR RTM support (see [#216](https://github.com/PerfDotNet/BenchmarkDotNet/issues/216)). **Breaking change:** we have dropped dnx451 and dnxcore50 support.
 * Migration from MSBuild to Roslyn, which supports Mono on Linux and MacOS (see [#149](https://github.com/PerfDotNet/BenchmarkDotNet/issues/149)).
@@ -10,6 +10,12 @@
 * Minor bugfixes and improvements
 
 _Milestone: [v0.9.8](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.8)_
+
+_Date: July 07, 2016_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.8
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.9.8
 
 ## 0.9.7
 
