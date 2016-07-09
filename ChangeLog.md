@@ -1,3 +1,11 @@
+## _0.9.9 (soon)_
+
+* Attribute config style (see [#166](https://github.com/PerfDotNet/BenchmarkDotNet/issues/166))
+* New statistics columns: `Skewness`, `Kurtosis`, `WelchTTestPValue`
+* Improved math for the `Scaled` column
+
+_Milestone: [v0.9.9](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.9)_
+
 ## 0.9.8
 
 * CoreCLR RTM support (see [#216](https://github.com/PerfDotNet/BenchmarkDotNet/issues/216)). **Breaking change:** we have dropped dnx451 and dnxcore50 support.
