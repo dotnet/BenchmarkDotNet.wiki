@@ -4,6 +4,7 @@
 * New statistics columns: `Skewness`, `Kurtosis`, `WelchTTestPValue`
 * Improved math for the `Scaled` column
 * Online documentation (see [#219](https://github.com/PerfDotNet/BenchmarkDotNet/issues/219))
+* Bugfixes
 
 _Milestone: [v0.9.9](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.9)_
 
