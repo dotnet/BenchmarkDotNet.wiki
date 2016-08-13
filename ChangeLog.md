@@ -1,10 +1,13 @@
 ## _0.9.9 (soon)_
 
 * Attribute config style (see [#166](https://github.com/PerfDotNet/BenchmarkDotNet/issues/166))
-* New statistics columns: `Skewness`, `Kurtosis`, `WelchTTestPValue`
-* Improved math for the `Scaled` column
-* Online documentation (see [#219](https://github.com/PerfDotNet/BenchmarkDotNet/issues/219))
-* Bugfixes
+* [Online documentation](https://perfdotnet.github.io/BenchmarkDotNet/index.htm) (see [#219](https://github.com/PerfDotNet/BenchmarkDotNet/issues/219))
+* Mono LLVM support (see [#226](https://github.com/PerfDotNet/BenchmarkDotNet/issues/226))
+* Async method support (see [#236](https://github.com/PerfDotNet/BenchmarkDotNet/issues/236))
+* NuGet packages and repo layout restructuring (see [#225](https://github.com/PerfDotNet/BenchmarkDotNet/issues/225), [#228](https://github.com/PerfDotNet/BenchmarkDotNet/issues/228))
+* `[Cleanup]` attribute (see [#215](https://github.com/PerfDotNet/BenchmarkDotNet/issues/215))
+* New statistics columns: `Skewness`, `Kurtosis`, `WelchTTestPValue`, Improved math for the `Scaled` column
+* Minor improvements and bug fixes
 
 _Milestone: [v0.9.9](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.9)_
 
@@ -69,7 +72,7 @@ _NuGet Packages:_
 * Changed used msbuild version: 12 for .NET 4.5 (VS 2013), 14 for .NET 4.6 (VS 2015). Closed [#132](https://github.com/PerfDotNet/BenchmarkDotNet/issues/132) and [#137](https://github.com/PerfDotNet/BenchmarkDotNet/issues/137)
 * Switched to new ‘dotnet’ target framework monikers (dotnet5.4 instead of dnxcore50), [why](https://github.com/aspnet/Announcements/issues/98)
 * dnx452, dnx46, net462 support added
-* [Executing single Benchmark for multiple Runtimes also with Diagnoser attached](https://github.com/PerfDotNet/BenchmarkDotNet/pull/117)
+* Executing single Benchmark for multiple Runtimes also with Diagnoser attached (see [#117](https://github.com/PerfDotNet/BenchmarkDotNet/pull/117))
 * Misc minor changes
 
 _Milestone: [v0.9.5](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.5)_
