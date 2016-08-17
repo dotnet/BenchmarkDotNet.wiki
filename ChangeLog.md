@@ -1,4 +1,4 @@
-## _0.9.9 (soon)_
+## 0.9.9
 
 * Attribute config style (see [#166](https://github.com/PerfDotNet/BenchmarkDotNet/issues/166))
 * [Online documentation](https://perfdotnet.github.io/BenchmarkDotNet/index.htm) (see [#219](https://github.com/PerfDotNet/BenchmarkDotNet/issues/219))
@@ -10,7 +10,17 @@
 * Now current default branch is `master`
 * Minor improvements and bug fixes
 
+_Date: August 18, 2016_
+
 _Milestone: [v0.9.9](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.9)_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.9.9
+* https://www.nuget.org/packages/BenchmarkDotNet.Core/0.9.9
+* https://www.nuget.org/packages/BenchmarkDotNet.Toolchains.Roslyn/0.9.9
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.9.9
+
+_Online Documentation:_ https://perfdotnet.github.io/BenchmarkDotNet/
 
 ## 0.9.8
 
