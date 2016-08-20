@@ -1,3 +1,13 @@
+## _0.9.10 (soon)_
+
+* JsonExporters refactoring (see the Exporters/Json section in the documentation)
+  * Renamed JsonExporters classed and attributes
+  * JsonExporters with custom settings
+  * JsonExporters now includes information about the target type namespace (see [#246](https://github.com/PerfDotNet/BenchmarkDotNet/issues/246)).
+* Add `PropertyColumn.Namespace` and `NamespaceColumnAttribute`
+
+_Milestone: [v0.9.10](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.10)_
+
 ## 0.9.9
 
 * Attribute config style (see [#166](https://github.com/PerfDotNet/BenchmarkDotNet/issues/166))
