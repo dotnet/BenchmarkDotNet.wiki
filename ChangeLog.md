@@ -5,6 +5,7 @@
   * JsonExporters with custom settings
   * JsonExporters now includes information about the target type namespace (see [#246](https://github.com/PerfDotNet/BenchmarkDotNet/issues/246)).
 * Add `PropertyColumn.Namespace` and `NamespaceColumnAttribute`
+* Add `JetBrains.Annotations` (see [#253](https://github.com/PerfDotNet/BenchmarkDotNet/pull/253))
 
 _Milestone: [v0.9.10](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.10)_
 
