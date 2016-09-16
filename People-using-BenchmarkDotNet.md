@@ -14,7 +14,7 @@
 * [infiniforms.io](infiniforms.io)
 * [ImageProcessor](https://github.com/JimBobSquarePants/ImageProcessor)
 * [Accord.NET Framework](http://accord-framework.net/) ([benchmarks](https://github.com/accord-net/framework/blob/development/Tools/Performance/Comparer/CurrentVersion/KernelSupportVectorMachineTest.cs))
-* [Shaman.Roslyn.LinqRewrite](https://github.com/antiufo/roslyn-linq-rewrite/tree/master/RoslynLinqRewrite/Shaman.Roslyn.LinqRewrite.Benchmark)
+* [Shaman.Roslyn.LinqRewrite](https://github.com/antiufo/roslyn-linq-rewrite/blob/master/RoslynLinqRewrite/Shaman.Roslyn.LinqRewrite.Benchmark/Program.cs)
 
 ## Blog Posts
 * [http://dikoding.cloudapp.net/chat/benchmarkdotnet](http://dikoding.cloudapp.net/chat/benchmarkdotnet)
