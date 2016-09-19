@@ -1,11 +1,15 @@
-## _0.9.10 (soon)_
+## _0.10.0 (soon)_
 
+* Job and Column API refactoring (see new documentation)
+* Measurement engine improvements
+* Horology enhancement (see `TimeInterval` and `Frequency`)
+* Introduced `RankColumn` which is based on `WelchTTest` (see [157aabc3](https://github.com/PerfDotNet/BenchmarkDotNet/commit/cf839a0d7ecfdf93da709b63fe324fd2157aabc3))
 * JsonExporters refactoring (see the Exporters/Json section in the documentation)
   * Renamed JsonExporters classed and attributes
   * JsonExporters with custom settings
   * JsonExporters now includes information about the target type namespace (see [#246](https://github.com/PerfDotNet/BenchmarkDotNet/issues/246)).
-* Add `PropertyColumn.Namespace` and `NamespaceColumnAttribute`
 * Add `JetBrains.Annotations` (see [#253](https://github.com/PerfDotNet/BenchmarkDotNet/pull/253))
+* RFC 4180 support in CSV exporters (see [#241](https://github.com/PerfDotNet/BenchmarkDotNet/issues/241))
 
 _Milestone: [v0.9.10](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.10)_
 
