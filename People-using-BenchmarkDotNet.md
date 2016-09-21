@@ -23,6 +23,7 @@
 * [Benchmarking .NET code](http://www.hanselman.com/blog/BenchmarkingNETCode.aspx)
 * [Benchmark - the correct tool](http://blogashwani.blogspot.co.il/2016/02/benchmark-correct-tool.html)
 * [An Optimization Exercise](https://kevinmontrose.com/2016/04/26/an-optimization-exercise/)
+* [Inspecting aspects and interception in .NET, part 2](https://www.erikheemskerk.nl/inspecting-aspects-interception-2/)
 
 ## Companies
 * [Corvalius](http://corvalius.com)
