@@ -15,6 +15,9 @@
 * [ImageProcessor](https://github.com/JimBobSquarePants/ImageProcessor)
 * [Accord.NET Framework](http://accord-framework.net/) ([benchmarks](https://github.com/accord-net/framework/blob/development/Tools/Performance/Comparer/CurrentVersion/KernelSupportVectorMachineTest.cs))
 * [Shaman.Roslyn.LinqRewrite](https://github.com/antiufo/roslyn-linq-rewrite/blob/master/RoslynLinqRewrite/Shaman.Roslyn.LinqRewrite.Benchmark/Program.cs)
+* [ElasticSearch.Net Documentation](https://www.elastic.co/guide/en/elasticsearch/client/net-api/current/bool-queries.html#_perfomance_considerations)
+* [Expecto.BenchmarkDotNet](https://github.com/haf/expecto/releases/tag/v1.1.0)
+
 
 ## Blog Posts
 * [http://dikoding.cloudapp.net/chat/benchmarkdotnet](http://dikoding.cloudapp.net/chat/benchmarkdotnet)
