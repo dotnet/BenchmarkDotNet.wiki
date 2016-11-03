@@ -17,6 +17,7 @@
 * [Shaman.Roslyn.LinqRewrite](https://github.com/antiufo/roslyn-linq-rewrite/blob/master/RoslynLinqRewrite/Shaman.Roslyn.LinqRewrite.Benchmark/Program.cs)
 * [ElasticSearch.Net Documentation](https://www.elastic.co/guide/en/elasticsearch/client/net-api/current/bool-queries.html#_perfomance_considerations)
 * [Expecto.BenchmarkDotNet](https://github.com/haf/expecto/releases/tag/v1.1.0)
+* [Superpower](https://github.com/datalust/superpower#performance) (A C# parser combinator library)
 
 
 ## Blog Posts
