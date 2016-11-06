@@ -10,8 +10,9 @@
   * JsonExporters now includes information about the target type namespace (see [#246](https://github.com/PerfDotNet/BenchmarkDotNet/issues/246)).
 * Add `JetBrains.Annotations` (see [#253](https://github.com/PerfDotNet/BenchmarkDotNet/pull/253))
 * RFC 4180 support in CSV exporters (see [#241](https://github.com/PerfDotNet/BenchmarkDotNet/issues/241))
+* Many bugfixes
 
-_Milestone: [v0.9.10](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.9.10)_
+_Milestone: [v0.10.0](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.0)_
 
 ## 0.9.9
 
