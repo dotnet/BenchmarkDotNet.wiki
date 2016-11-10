@@ -1,5 +1,6 @@
-## _0.10.0 (soon)_
+## 0.10.0
 
+* Now BenchmarkDotNet is a part of .NET Foundation
 * Job and Column API refactoring (see new documentation)
 * Measurement engine improvements
 * Horology enhancement (see `TimeInterval` and `Frequency`)
@@ -12,7 +13,17 @@
 * RFC 4180 support in CSV exporters (see [#241](https://github.com/PerfDotNet/BenchmarkDotNet/issues/241))
 * Many bugfixes
 
+_Date: November 10, 2016_
+
 _Milestone: [v0.10.0](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.0)_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.10.0
+* https://www.nuget.org/packages/BenchmarkDotNet.Core/0.10.0
+* https://www.nuget.org/packages/BenchmarkDotNet.Toolchains.Roslyn/0.10.0
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.10.0
+
+_Online Documentation:_ https://dotnet.github.io/BenchmarkDotNet/
 
 ## 0.9.9
 
