@@ -1,3 +1,5 @@
+## *0.10.1 (soon)*
+
 ## 0.10.0
 
 * Now BenchmarkDotNet is a part of .NET Foundation
