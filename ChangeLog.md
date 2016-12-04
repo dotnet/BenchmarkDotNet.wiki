@@ -1,4 +1,4 @@
-## *0.10.1 (soon)*
+## 0.10.1
 
 * MemoryDiagnoser got improved. The changes:
   * Memory Diagnoser is now part of BenchmarkDotNet.Core.dll, and it's **enabled by default**
@@ -9,11 +9,15 @@
 * Improved information about environment in summary
 * Minor bugfixes
 
-_Date: TBA_
+_Date: December 04, 2016_
 
 _Milestone: [v0.10.1](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.1)_
 
-
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.10.1
+* https://www.nuget.org/packages/BenchmarkDotNet.Core/0.10.1
+* https://www.nuget.org/packages/BenchmarkDotNet.Toolchains.Roslyn/0.10.1
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.10.1
 
 ## 0.10.0
 
