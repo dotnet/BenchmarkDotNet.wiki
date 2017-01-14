@@ -1,3 +1,9 @@
+## *0.10.2 (soon)*
+
+_Date: TBA_
+
+_Milestone: [v0.10.2](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.2)_
+
 ## 0.10.1
 
 * MemoryDiagnoser got improved. The changes:
