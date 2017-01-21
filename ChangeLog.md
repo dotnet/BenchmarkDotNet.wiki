@@ -1,4 +1,4 @@
-## *0.10.2 (soon)*
+## 0.10.2
 
 * Closed [#307](https://github.com/dotnet/BenchmarkDotNet/issues/307): culture invariant statistics output
 * Closed [#321](https://github.com/dotnet/BenchmarkDotNet/issues/321): persist optimized, auto-generated dll compiled from url/plain code
@@ -10,9 +10,15 @@
 * Improved precision of nanobenchmarks
 * Minor infrastructure changes and misc fixes
 
-_Date: TBA_
+_Date: January 21, 2017_
 
 _Milestone: [v0.10.2](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.2)_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.10.2
+* https://www.nuget.org/packages/BenchmarkDotNet.Core/0.10.2
+* https://www.nuget.org/packages/BenchmarkDotNet.Toolchains.Roslyn/0.10.2
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.10.2
 
 ## 0.10.1
 
