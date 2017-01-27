@@ -1,3 +1,9 @@
+## *0.10.3 (soon)*
+
+_Date: TBA_
+
+_Milestone: [v0.10.3](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.2)_
+
 ## 0.10.2
 
 * Closed [#307](https://github.com/dotnet/BenchmarkDotNet/issues/307): culture invariant statistics output
