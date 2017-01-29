@@ -1,5 +1,8 @@
 ## *0.10.3 (soon)*
 
+* New plots and RPlotExporter (density plots for each job; cumulative mean plots)
+* Fixed exporter order (now RPlotExporer uses the actual measurements instead of previous version)
+
 _Date: TBA_
 
 _Milestone: [v0.10.3](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.3)_
