@@ -2,6 +2,7 @@
 
 * New plots and RPlotExporter (density plots for each job; cumulative mean plots)
 * Fixed exporter order (now RPlotExporer uses the actual measurements instead of previous version)
+* Xplat RuntimeInformation.GetProcessorName()
 
 _Date: TBA_
 
