@@ -2,7 +2,8 @@
 
 * New plots and RPlotExporter (density plots for each job; cumulative mean plots)
 * Fixed exporter order (now RPlotExporer uses the actual measurements instead of previous version)
-* Xplat RuntimeInformation.GetProcessorName()
+* Xplat improvments in RuntimeInformation
+* Introduced `RunStrategy.Monitoring`
 
 _Date: TBA_
 
