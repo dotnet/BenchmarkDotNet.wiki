@@ -1,4 +1,10 @@
-## *0.10.3 (soon)*
+## *0.10.4 (soon)*
+
+_Date: TBA_
+
+_Milestone: [v0.10.4](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.4)_
+
+## 0.10.3
 
 * **New .csprojs** support for .NET Core. Also for F# ([#366](https://github.com/dotnet/BenchmarkDotNet/issues/366))!
 * New plots and RPlotExporter (density plots for each job; cumulative mean plots)
@@ -7,13 +13,17 @@
 * Introduced `RunStrategy.Monitoring`
 * Possibility to set custom path for Mono ([#306](https://github.com/dotnet/BenchmarkDotNet/issues/306))
 * Possibility to set any .NET Core version >= 1.1 ([#336](https://github.com/dotnet/BenchmarkDotNet/issues/336))
+* **MemoryDiagnoser is now disabled by default (Breaking changes!!)** ([#369](https://github.com/dotnet/BenchmarkDotNet/issues/369))
 
-Breaking changes!!
-* **MemoryDiagnoser is now disabled by default** ([#369](https://github.com/dotnet/BenchmarkDotNet/issues/369))
-
-_Date: TBA_
+_Date: March 01, 2017_
 
 _Milestone: [v0.10.3](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.3)_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.10.3
+* https://www.nuget.org/packages/BenchmarkDotNet.Core/0.10.3
+* https://www.nuget.org/packages/BenchmarkDotNet.Toolchains.Roslyn/0.10.3
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.10.3
 
 ## 0.10.2
 
