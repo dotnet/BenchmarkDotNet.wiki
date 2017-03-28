@@ -1,5 +1,12 @@
 ## *0.10.4 (soon)*
 
+* New logo
+* Update to Roslyn 2.0, drop .NET 4.5 support ([#303](https://github.com/dotnet/BenchmarkDotNet/issues/303))
+* Initial support of HardwareCounters (Windows only)
+* Initial experimental support of in-process benchmarks
+* Optional configs for `BenchmarkSwitcher` ([#391](https://github.com/dotnet/BenchmarkDotNet/issues/391))
+* Minor bugfixes and API improvements
+
 _Date: TBA_
 
 _Milestone: [v0.10.4](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.4)_
