@@ -13,6 +13,7 @@
 * MarkdownExporter right-justifies numeric columns ([#421](https://github.com/dotnet/BenchmarkDotNet/pull/421))
 * Better colors for console output ([#376](https://github.com/dotnet/BenchmarkDotNet/issues/376))
 * Column legends
+* Add information about CPU microarchitecture for well-known processors to summary
 * Fix AssemblyInformationalVersionAttribute ([#382](https://github.com/dotnet/BenchmarkDotNet/issues/382))
 * Fix incorrect method filtering in BenchmarkSwitcher ([#365](https://github.com/dotnet/BenchmarkDotNet/issues/365))
 * Fix OS Version in Summary for Windows 10 ([#351](https://github.com/dotnet/BenchmarkDotNet/issues/351))
