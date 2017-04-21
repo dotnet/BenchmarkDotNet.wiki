@@ -1,4 +1,4 @@
-## *0.10.4 (soon)*
+## 0.10.4
 
 * New logo
 * Update to Roslyn 2.0, drop .NET 4.5 support ([#303](https://github.com/dotnet/BenchmarkDotNet/issues/303))
@@ -24,9 +24,15 @@
 * [Fix](https://github.com/dotnet/BenchmarkDotNet/commit/0a251b81b826876179740cc8b79c994a73a5cd51) MacOS detection
 * Minor bugfixes and API improvements
 
-_Date: TBA_
+_Date: April 21, 2017_
 
 _Milestone: [v0.10.4](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.4)_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.10.4
+* https://www.nuget.org/packages/BenchmarkDotNet.Core/0.10.4
+* https://www.nuget.org/packages/BenchmarkDotNet.Toolchains.Roslyn/0.10.4
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.10.4
 
 ## 0.10.3
 
