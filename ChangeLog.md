@@ -20,6 +20,7 @@
 * Fix --class and --method filtering  ([#249](https://github.com/dotnet/BenchmarkDotNet/issues/249))
 * Fix --exporters option ([#189](https://github.com/dotnet/BenchmarkDotNet/issues/189))
 * Fix escaping logic in CsvExporter ([#294](https://github.com/dotnet/BenchmarkDotNet/issues/294), [#409](https://github.com/dotnet/BenchmarkDotNet/pull/409))
+* [Fix](https://github.com/dotnet/BenchmarkDotNet/commit/0a251b81b826876179740cc8b79c994a73a5cd51) MacOS detection
 * Minor bugfixes and API improvements
 
 _Date: TBA_
