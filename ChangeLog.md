@@ -17,6 +17,7 @@
 * Fix AssemblyInformationalVersionAttribute ([#382](https://github.com/dotnet/BenchmarkDotNet/issues/382))
 * Fix incorrect method filtering in BenchmarkSwitcher ([#365](https://github.com/dotnet/BenchmarkDotNet/issues/365))
 * Fix OS Version in Summary for Windows 10 ([#351](https://github.com/dotnet/BenchmarkDotNet/issues/351))
+* Fix OS Version on Mono
 * Fix --class and --method filtering  ([#249](https://github.com/dotnet/BenchmarkDotNet/issues/249))
 * Fix --exporters option ([#189](https://github.com/dotnet/BenchmarkDotNet/issues/189))
 * Fix escaping logic in CsvExporter ([#294](https://github.com/dotnet/BenchmarkDotNet/issues/294), [#409](https://github.com/dotnet/BenchmarkDotNet/pull/409))
