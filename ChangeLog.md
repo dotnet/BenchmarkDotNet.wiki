@@ -1,3 +1,12 @@
+## *0.10.5 (soon)*
+
+* Fixed SizeUnit presentation in the summary table ([#434](https://github.com/dotnet/BenchmarkDotNet/issues/434))
+* In MemoryDiagnoser, now 1kB = 1014B (instead of 1000 in v0.10.4) ([#434](https://github.com/dotnet/BenchmarkDotNet/issues/434))
+
+_Date: TBA_
+
+_Milestone: [v0.10.5](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.5)_
+
 ## 0.10.4
 
 * New logo
