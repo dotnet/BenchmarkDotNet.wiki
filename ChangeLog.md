@@ -1,4 +1,10 @@
-## *0.10.5 (soon)*
+## *0.10.6 (soon)*
+
+_Date: TBA_
+
+_Milestone: [v0.10.6](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.6)_
+
+## 0.10.5
 
 * Fixed SizeUnit presentation in the summary table ([#434](https://github.com/dotnet/BenchmarkDotNet/issues/434))
 * In MemoryDiagnoser, now 1kB = 1024B (instead of 1000 in v0.10.4) ([#434](https://github.com/dotnet/BenchmarkDotNet/issues/434))
@@ -6,9 +12,15 @@
 * Hide ScaledSD column for small values ([da857ad7](https://github.com/dotnet/BenchmarkDotNet/commit/da857ad7eda77db813692d3c3678f8ad04f5af78))
 * Autoselecting amount of digits after the decimal point ([#404](https://github.com/dotnet/BenchmarkDotNet/issues/404))
 
-_Date: TBA_
+_Date: April 26, 2017_
 
 _Milestone: [v0.10.5](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.5)_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.10.5
+* https://www.nuget.org/packages/BenchmarkDotNet.Core/0.10.5
+* https://www.nuget.org/packages/BenchmarkDotNet.Toolchains.Roslyn/0.10.5
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.10.5
 
 ## 0.10.4
 
