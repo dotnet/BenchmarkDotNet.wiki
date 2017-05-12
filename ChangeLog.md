@@ -1,4 +1,10 @@
-## *0.10.6 (soon)*
+## *0.10.7 (soon)*
+
+_Date: TBA_
+
+_Milestone: [v0.10.7](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.7)_
+
+## 0.10.6
 
 * Removed buggy allocation from Engine which was spoiling the results of MemoryDiagnoser for micro benchmarks. This part of the code is now guarded with very strict integration tests, it should never happen again. We now also exclude the side effects of the Allocation Quantum. **This bug was serious, you must update to `0.10.6`** ([#439](https://github.com/dotnet/BenchmarkDotNet/issues/439))
 * Support of the `PackageTargetFallback` setting which allows to reference components that target old framework monikers (like `dotnet5.4` or `portable-net45+win8`) ([#438](https://github.com/dotnet/BenchmarkDotNet/issues/438))
@@ -7,9 +13,15 @@
 * Fix problem with RPlotExporter and quoted directories in %PATH% ([#446](https://github.com/dotnet/BenchmarkDotNet/issues/446))
 * Show Windows brand version in summary
 
-_Date: TBA_
+_Date: May 12, 2017_
 
 _Milestone: [v0.10.6](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.6)_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.10.6
+* https://www.nuget.org/packages/BenchmarkDotNet.Core/0.10.6
+* https://www.nuget.org/packages/BenchmarkDotNet.Toolchains.Roslyn/0.10.6
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.10.6
 
 ## 0.10.5
 
