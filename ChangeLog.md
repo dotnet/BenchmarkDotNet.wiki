@@ -1,5 +1,8 @@
 ## *0.10.7 (soon)*
 
+* LinqPad support ([#66](https://github.com/dotnet/BenchmarkDotNet/issues/66), [#445](https://github.com/dotnet/BenchmarkDotNet/issues/445))
+* Benchmark filters and categories ([#248](https://github.com/dotnet/BenchmarkDotNet/issues/248))
+
 _Date: TBA_
 
 _Milestone: [v0.10.7](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.7)_
