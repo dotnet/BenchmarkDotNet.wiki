@@ -1,4 +1,10 @@
-## *0.10.7 (soon)*
+## *0.10.8 (soon)*
+
+_Date: TBA_
+
+_Milestone: [v0.10.8](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.8)_
+
+## 0.10.7
 
 * LINQPad support (5.22.05+) ([#66](https://github.com/dotnet/BenchmarkDotNet/issues/66), [#445](https://github.com/dotnet/BenchmarkDotNet/issues/445))
 * Benchmark filters and categories ([#248](https://github.com/dotnet/BenchmarkDotNet/issues/248))
@@ -7,9 +13,15 @@
 * Building Sources on Linux: it's possible to build the solution (with unloaded F#/VB projects), run samples (for both net46/netcoreapp1.1), run unit tests (for netcoreapp1.1 only)
 * Fix minor bugs in `JsonExporter` ([#451](https://github.com/dotnet/BenchmarkDotNet/pull/451))
 
-_Date: TBA_
+_Date: June 05, 2017_
 
 _Milestone: [v0.10.7](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.7)_
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.10.7
+* https://www.nuget.org/packages/BenchmarkDotNet.Core/0.10.7
+* https://www.nuget.org/packages/BenchmarkDotNet.Toolchains.Roslyn/0.10.7
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.10.7
 
 ## 0.10.6
 
