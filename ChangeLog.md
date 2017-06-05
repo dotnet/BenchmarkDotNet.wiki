@@ -3,6 +3,7 @@
 * LinqPad support (5.22.05+) ([#66](https://github.com/dotnet/BenchmarkDotNet/issues/66), [#445](https://github.com/dotnet/BenchmarkDotNet/issues/445))
 * Benchmark filters and categories ([#248](https://github.com/dotnet/BenchmarkDotNet/issues/248))
 * Updated setup/cleanup attributes: `[GlobalSetup]`, `[GlobalCleanup]`, `[IterationSetup]`, `[IterationCleanup]` ([#270](https://github.com/dotnet/BenchmarkDotNet/issues/270), [#274](https://github.com/dotnet/BenchmarkDotNet/issues/274), [#325](https://github.com/dotnet/BenchmarkDotNet/issues/325))
+* Better Value Types support ([afa803d0](https://github.com/dotnet/BenchmarkDotNet/commit/afa803d0e38c0e11864b2e4394d4a85d3801d944))
 * Fix minor bugs in JsonExporter ([#451](https://github.com/dotnet/BenchmarkDotNet/pull/451))
 
 _Date: TBA_
