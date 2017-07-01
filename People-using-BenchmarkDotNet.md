@@ -6,7 +6,7 @@
 * [Noda Time](https://github.com/nodatime/nodatime/tree/master/src/NodaTime.Benchmarks/NodaTimeTests)
 * [Codealike](https://codealike.com)
 * [RavenDB](http://ravendb.net/)
-* [CacheManager](http://cachemanager.net/Documentation/Index/cachemanager_readme)
+* [CacheManager](https://github.com/MichaCo/CacheManager)
 * [C# Object 2 Object Mapping Benchmarks](https://github.com/lusocoding/dotnet-objmap-benchmark)
 * [fast-member](https://github.com/mgravell/fast-member/blob/master/FastMember.Tests/Program.cs)
 * [RampUp - .NET library providing performant low-alloc algorithms and structures](https://github.com/Scooletz/RampUp)
