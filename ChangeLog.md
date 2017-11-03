@@ -9,6 +9,8 @@ Highlights:
 * Better environment description
 * More: additional sections in the documentation, bug fixes, build script improvements, internal refactoring.
 
+Overview post: [BenchmarkDotNet v0.10.10](http://aakinshin.net/blog/post/bdn-v0_10_10/)
+
 This release includes **95** commits by **12** contributors:
 * [@adamsitnik](https://github.com/adamsitnik)
 * [@aidmsu](https://github.com/aidmsu)
