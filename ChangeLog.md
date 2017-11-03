@@ -1,8 +1,8 @@
-## *0.10.10 (soon)*
+## 0.10.10
 
 Highlights:
 
-* Disassembly Diagnoser
+* Disassembly Diagnoser (read more here: [Disassembling .NET Code with BenchmarkDotNet](http://adamsitnik.com/Disassembly-Diagnoser/))
 * ParamsSources
 * .NET Core x86 support
 * Environment variables and Mono args support
@@ -83,7 +83,7 @@ Thank you very much!
 * [#565](https://github.com/dotnet/BenchmarkDotNet/pull/565) Single point of full config creation 
 * [#569](https://github.com/dotnet/BenchmarkDotNet/pull/569) Update cakebuild scripts
 
-_Date: TBA_
+_Date: November 03, 2017_
 
 _Milestone: [v0.10.10](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.10)_
 ([List of commits](https://github.com/dotnet/BenchmarkDotNet/compare/v0.10.9...v0.10.10))
