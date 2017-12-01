@@ -1,3 +1,57 @@
+## 0.10.11
+
+#### Highlights
+
+*  ByRef and Stack-only support ([#492](https://github.com/dotnet/BenchmarkDotNet/issues/492), [sample](https://github.com/dotnet/BenchmarkDotNet/blob/edf20758871ec621fdbfd93d862769da46c4bf15/samples/BenchmarkDotNet.Samples/IL/IL_RefReturns.cs))
+* .NET Core 2.1 support ([#587](https://github.com/dotnet/BenchmarkDotNet/issues/587))
+* Improved LINQPad support
+* Smart logic for precision in ScaledColumn ([#509](https://github.com/dotnet/BenchmarkDotNet/issues/509), [#590](https://github.com/dotnet/BenchmarkDotNet/issues/590))
+* Better macOS version detection ([15d72388](https://github.com/dotnet/BenchmarkDotNet/commit/15d72388436c1060e87662b5f4519b9e7e071627))
+* Minor fixes and improvements
+
+#### Resolved Issues
+
+* [#509](https://github.com/dotnet/BenchmarkDotNet/issues/509) Better formatting for the Scaled column
+* [#579](https://github.com/dotnet/BenchmarkDotNet/issues/579) Improve error message about non-optimized dependencies
+* [#580](https://github.com/dotnet/BenchmarkDotNet/issues/580) How to get benchmarks running from LINQPad? 
+* [#587](https://github.com/dotnet/BenchmarkDotNet/issues/587) Support netcoreapp2.1
+* [#588](https://github.com/dotnet/BenchmarkDotNet/issues/588) Broken appveyor build
+* [#593](https://github.com/dotnet/BenchmarkDotNet/issues/593) BenchmarkDotNet is not working with LinqPad
+
+#### Merged Pull Requests
+
+* [#492](https://github.com/dotnet/BenchmarkDotNet/issues/492) ByRef and Stack-only support 
+* [#575](https://github.com/dotnet/BenchmarkDotNet/issues/575) xUnit runner upgrade and small tests refactoring
+* [#584](https://github.com/dotnet/BenchmarkDotNet/issues/584) Fixed typo
+* [#589](https://github.com/dotnet/BenchmarkDotNet/issues/589) Add support for netcoreapp2.1
+* [#590](https://github.com/dotnet/BenchmarkDotNet/issues/590) Add precision to Scaled Column 
+* [#591](https://github.com/dotnet/BenchmarkDotNet/issues/591) Fix CI build 
+* [#592](https://github.com/dotnet/BenchmarkDotNet/issues/592) Removed a xunit workaround because an issue has been fixed
+* [#597](https://github.com/dotnet/BenchmarkDotNet/issues/597) Fix typo in WithCustomBuildConfiguration API
+
+#### Commits and Contributors
+
+This release includes [**18** commits](https://github.com/dotnet/BenchmarkDotNet/compare/v0.10.10...v0.10.11) by **8** contributors:
+* [@adamsitnik](https://github.com/adamsitnik)
+* [@AlekseiKudelia](https://github.com/AlekseiKudelia)
+* [@AndreyAkinshin](https://github.com/AndreyAkinshin)
+* [@benjamin-hodgson](https://github.com/benjamin-hodgson)
+* [@Chrisgozd](https://github.com/Chrisgozd)
+* [@cincuranet](https://github.com/cincuranet)
+* [@eerhardt](https://github.com/eerhardt)
+* [@Ky7m](https://github.com/Ky7m)
+
+_Date: December 01, 2017_
+
+_Milestone: [v0.10.11](https://github.com/PerfDotNet/BenchmarkDotNet/issues?q=milestone%3Av0.10.11)_
+([List of commits](https://github.com/dotnet/BenchmarkDotNet/compare/v0.10.10...v0.10.11))
+
+_NuGet Packages:_
+* https://www.nuget.org/packages/BenchmarkDotNet/0.10.11
+* https://www.nuget.org/packages/BenchmarkDotNet.Core/0.10.11
+* https://www.nuget.org/packages/BenchmarkDotNet.Toolchains.Roslyn/0.10.11
+* https://www.nuget.org/packages/BenchmarkDotNet.Diagnostics.Windows/0.10.11
+
 ## 0.10.10
 
 Highlights:
