@@ -4,6 +4,8 @@ In the [v0.10.12](https://github.com/dotnet/BenchmarkDotNet/issues?q=milestone:v
 14 issues were resolved and 10 pull requests where merged.
 This release includes 42 commits by 9 contributors.
 
+Overview post: [BenchmarkDotNet v0.10.12](http://aakinshin.net/blog/post/bdn-v0_10_12/)
+
 ### Highlights
 
 * **Improved DisassemblyDiagnoser:**
